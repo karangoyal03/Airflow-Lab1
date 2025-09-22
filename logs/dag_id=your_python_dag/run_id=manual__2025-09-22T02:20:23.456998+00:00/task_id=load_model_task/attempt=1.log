@@ -1,0 +1,27 @@
+[2025-09-22T02:28:17.062+0000] {taskinstance.py:1083} INFO - Dependencies all met for <TaskInstance: your_python_dag.load_model_task manual__2025-09-22T02:20:23.456998+00:00 [queued]>
+[2025-09-22T02:28:17.072+0000] {taskinstance.py:1083} INFO - Dependencies all met for <TaskInstance: your_python_dag.load_model_task manual__2025-09-22T02:20:23.456998+00:00 [queued]>
+[2025-09-22T02:28:17.073+0000] {taskinstance.py:1279} INFO - 
+--------------------------------------------------------------------------------
+[2025-09-22T02:28:17.074+0000] {taskinstance.py:1280} INFO - Starting attempt 1 of 1
+[2025-09-22T02:28:17.075+0000] {taskinstance.py:1281} INFO - 
+--------------------------------------------------------------------------------
+[2025-09-22T02:28:17.093+0000] {taskinstance.py:1300} INFO - Executing <Task(PythonOperator): load_model_task> on 2025-09-22 02:20:23.456998+00:00
+[2025-09-22T02:28:17.101+0000] {standard_task_runner.py:55} INFO - Started process 902 to run task
+[2025-09-22T02:28:17.105+0000] {standard_task_runner.py:82} INFO - Running: ['***', 'tasks', 'run', 'your_python_dag', 'load_model_task', 'manual__2025-09-22T02:20:23.456998+00:00', '--job-id', '14', '--raw', '--subdir', 'DAGS_FOLDER/***.py', '--cfg-path', '/tmp/tmprx2fpgpi']
+[2025-09-22T02:28:17.107+0000] {standard_task_runner.py:83} INFO - Job 14: Subtask load_model_task
+[2025-09-22T02:28:17.173+0000] {task_command.py:388} INFO - Running <TaskInstance: your_python_dag.load_model_task manual__2025-09-22T02:20:23.456998+00:00 [running]> on host 4c220635efd5
+[2025-09-22T02:28:17.249+0000] {taskinstance.py:1509} INFO - Exporting the following env vars:
+AIRFLOW_CTX_DAG_OWNER=your_name
+AIRFLOW_CTX_DAG_ID=your_python_dag
+AIRFLOW_CTX_TASK_ID=load_model_task
+AIRFLOW_CTX_EXECUTION_DATE=2025-09-22T02:20:23.456998+00:00
+AIRFLOW_CTX_TRY_NUMBER=1
+AIRFLOW_CTX_DAG_RUN_ID=manual__2025-09-22T02:20:23.456998+00:00
+[2025-09-22T02:28:17.299+0000] {logging_mixin.py:137} INFO - Optimal no. of clusters: 8
+[2025-09-22T02:28:17.301+0000] {warnings.py:110} WARNING - /home/***/.local/lib/python3.7/site-packages/sklearn/base.py:444: UserWarning: X has feature names, but KMeans was fitted without feature names
+  f"X has feature names, but {self.__class__.__name__} was fitted without"
+
+[2025-09-22T02:28:17.428+0000] {python.py:177} INFO - Done. Returned value was: 9
+[2025-09-22T02:28:17.467+0000] {taskinstance.py:1323} INFO - Marking task as SUCCESS. dag_id=your_python_dag, task_id=load_model_task, execution_date=20250922T022023, start_date=20250922T022817, end_date=20250922T022817
+[2025-09-22T02:28:17.518+0000] {local_task_job.py:208} INFO - Task exited with return code 0
+[2025-09-22T02:28:17.534+0000] {taskinstance.py:2578} INFO - 0 downstream tasks scheduled from follow-on schedule check
